@@ -2,11 +2,11 @@ import time
 dictionnaire = {"pomme": 0.57, "banane": 1, "poire": 0.80, "pastèque": 4.99, "cerise": 3.50}
 items = list(dictionnaire.keys())
 prix = list(dictionnaire.values())
-panier = {}
-total = 0
-objet = ""
 nb_items = len(items)
 nb_panier = 0
+panier = {}
+objet = ""
+total = 0
 
 def stock():
     print("\n----- STOCK -----")
